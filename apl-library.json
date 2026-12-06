@@ -1,0 +1,20 @@
+{
+  "name": "textarena",
+  "package": "TextArena",
+  "version": "1.0.0",
+  "title": "مكتبة textarena — مكتبة textarena للغة APL للغة APL",
+  "description": "مكتبة textarena للغة APL. كلمات عربية للغة APL تلف حزمة textarena.",
+  "entry": "textarena_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "TextArena"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textarena"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textarena"
+}
