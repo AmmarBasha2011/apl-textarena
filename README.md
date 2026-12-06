@@ -24,7 +24,7 @@ pip install TextArena
 
 ## الكلمات اللي بتضيفها
 
-**723 عنصراً عربياً** (الدوال: 697، الثوابت: 26).
+**718 عنصراً عربياً** (الدوال: 692، الثوابت: 26).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -205,11 +205,6 @@ pip install TextArena
 | `تيكستارينا_ينفس_بوكير_رينديرير_إنشاء_بورد_نص` | `textarena.envs.Poker.renderer.create_board_str` | دالة |
 | `تيكستارينا_ينفس_بوكير_رينديرير_ريندير_كارد_رو` | `textarena.envs.Poker.renderer.render_card_row` | دالة |
 | `تيكستارينا_ينفس_بوكير_رينديرير_كارد_بلوك` | `textarena.envs.Poker.renderer.card_block` | دالة |
-| `تيكستارينا_ينفس_بوكير_ينف_انسخ_بوكير_ينف` | `textarena.envs.Poker.env copy.PokerEnv` | دالة |
-| `تيكستارينا_ينفس_بوكير_ينف_انسخ_بوكير_ينف_جلب_بورد_نص` | `textarena.envs.Poker.env copy.PokerEnv.get_board_str` | دالة |
-| `تيكستارينا_ينفس_بوكير_ينف_انسخ_بوكير_ينف_ديتيرمين_وينير` | `textarena.envs.Poker.env copy.PokerEnv.determine_winner` | دالة |
-| `تيكستارينا_ينفس_بوكير_ينف_انسخ_بوكير_ينف_ريسيت` | `textarena.envs.Poker.env copy.PokerEnv.reset` | دالة |
-| `تيكستارينا_ينفس_بوكير_ينف_انسخ_بوكير_ينف_ستيب` | `textarena.envs.Poker.env copy.PokerEnv.step` | دالة |
 | `تيكستارينا_ينفس_بوكير_ينف_بوكير_ينف` | `textarena.envs.Poker.env.PokerEnv` | دالة |
 | `تيكستارينا_ينفس_بوكير_ينف_بوكير_ينف_جلب_بورد_نص` | `textarena.envs.Poker.env.PokerEnv.get_board_str` | دالة |
 | `تيكستارينا_ينفس_بوكير_ينف_بوكير_ينف_ديتيرمين_وينير` | `textarena.envs.Poker.env.PokerEnv.determine_winner` | دالة |
